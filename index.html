@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>🎓 Student Management Dashboard</h1>
+        <p>Manage student records easily with add, edit, delete & search options.</p>
+    </header>
+
+    <section class="form-box">
+        <h2>Add / Update Student</h2>
+
+        <input type="hidden" id="editIndex">
+
+        <div class="input-row">
+            <input type="text" id="name" placeholder="Student Name">
+            <input type="text" id="regno" placeholder="Register Number">
+        </div>
+
+        <div class="input-row">
+            <input type="text" id="dept" placeholder="Department">
+            <input type="number" id="year" placeholder="Year">
+        </div>
+
+        <input type="number" id="marks" placeholder="Marks">
+
+        <button class="btn-add" onclick="addStudent()">💾 Save Student</button>
+    </section>
+
+    <section class="table-section">
+        <div class="search-box">
+            <input type="text" id="search" placeholder="🔍 Search by name or reg no..." onkeyup="searchStudent()">
+        </div>
+
+        <table id="studentTable">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Reg No</th>
+                    <th>Dept</th>
+                    <th>Year</th>
+                    <th>Marks</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
